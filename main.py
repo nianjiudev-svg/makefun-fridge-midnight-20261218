@@ -1,0 +1,1 @@
+import os; os.makedirs("/output", exist_ok=True); open("/output/entry.txt", "w", encoding="utf-8").write("At midnight the fridge light judged my third visit, so I took the cheese and left my dignity as collateral.")
